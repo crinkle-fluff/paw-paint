@@ -8,7 +8,7 @@ Then upload the whole thing to your own Github!
 
 ### GitHub Pages
 Setup github pages at
-https://github.com/<your-account>/<your-repo-name>/settings/pages
+`https://github.com/<your-account>/<your-repo-name>/settings/pages`
 There, choose "Deploy from a branch", then "main" and "/ (root)".
 
 That's it! Have fun!
